@@ -16,7 +16,6 @@ For the E1800 project, a course project for CSC 517 at NCSU during the Spring of
 
 Some Additional tasks accomplished by our team are:
 
-* Cleaned up Student Task page by separating Current and Past assignment lists
 * Added pagination to past-due assignments on task list
 * Refactored the controller classes: TODO
 * TODO
@@ -79,7 +78,8 @@ TODO: Explanation (include screenshots!)
 TODO: Explanation (include screenshots!)
 
 ### Added pagination to past-due assignments
-TODO: Explanation (include screenshots!)
+TODO: Explanation (include screenshots!)<br/>
+If there are more than 10 past or current assignments due, each table will individually paginate. Meaning you could be on page 2 of current assignments but also page 4 of past assignments. 
 
 ### Refactoring of TODO
 TODO: Explanation
