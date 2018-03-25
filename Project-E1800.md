@@ -24,11 +24,18 @@ Some Additional tasks accomplished by our team are:
 ## Overview of Files Modified
 
 TODO: Make additions as you fill out below section
+app/views/student_task/list.html.erb
+app/controllers/student_task_controller.rb
+app/helpers/student_task_helper.rb
+config/initializers/will_paginat_array_fix.rb
+
 
 ## Detailed Explanation of Changes made: Primary tasks
 
 ### Adding past-due assignments to task page
 TODO: Explanation (include screenshots!)
+Currently, the student task list consists of one list of all assignments that are and have been assigned to the student regardless of their due date. Now a separate table exists for assignments that are past due. This table is sorted to show the most recent past due assignments at the top of the table. The table that used to be all student tasks is now assignments that are currently due. This table is sorted by due date to show assignments that are due the soonest at the top of the table.
+![](https://imgur.com/a/wsJDQ)
 
 ### Highlighting current and next due dates
 TODO: Explanation (include screenshots!)
