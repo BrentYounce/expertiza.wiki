@@ -43,7 +43,8 @@ In the list.html.erb file a new table was created to hold all of the past assign
 
 To create the ability for the will_paginate gem to add pagination based on an array the will_paginate_array_fix.rb file was added to the initializers folder.<br/>
 
-![Past Due Table](https://imgur.com/a/wsJDQ)<br/>
+![Past Due Table](https://imgur.com/a/wsJDQ)
+<br/>
 
 ### Highlighting current and next due dates
 TODO: Explanation (include screenshots!)<br/>
