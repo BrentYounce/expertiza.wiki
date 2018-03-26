@@ -1,1 +1,1 @@
-Project Wiki: [Project E1800](https://github.com/BrentYounce/expertiza/wiki/Project-E1800)
+Project Wiki: [Project E1800](http://wiki.expertiza.ncsu.edu/index.php/CSC/ECE_517_Spring_2018_-_E1800:_Add_past-due_assignments_to_task_list)
