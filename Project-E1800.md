@@ -23,6 +23,7 @@ Some Additional tasks accomplished by our team are:
 ## Overview of Files Modified
 
 TODO: Make additions as you fill out below section
+
 app/views/student_task/list.html.erb<br/>
 app/controllers/student_task_controller.rb<br/>
 app/helpers/student_task_helper.rb<br/>
@@ -69,6 +70,9 @@ The information about students you have worked with was moved out of the existin
 
 ### Show required action for reviews
 TODO: Explanation (include screenshots!)
+
+This change involved editing list.html.erb.<br/><br/>
+The existing "Current Assignments" table was modified, so that the cells pertaining to the "Current Stage" would be formatted based on if the current stage was "Review". If the current stage is review, an icon appears next to the review link, as to draw users attention towards it. The hover text for the icon reads "Please complete peer review stage.", which is meant to heighten the importance of completing the peer review. 
 
 ### Testing
 TODO: Explanation (include screenshots!)
